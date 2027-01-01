@@ -10,6 +10,12 @@ Practical troubleshooting documentation for Level 1 and Level 2 IT support.
 | [Log Analysis Guide]| Reading Windows, Linux and macOS logs to find the cause of a fault |
 | [Remote Access Guide]| Access Tools, Instruction and Guide for Windows, macOS and Linux |
 | [IT Support Command Reference]| Covering CMD, PowerShell, macOS and Linux commands |
+| [Acitve Directory and Microsoft 365 Administration]| Users, groups, password resets, licences, shared mailboxes, MFA |
+| [Networking Fundamentals for Support]| IP addressing, DNS, DHCP, subnets, VLANs, VPN, common ports |
+| [Security Incident Response for Help Desk]| Spotting phishing, isolating devices, collecting evidence, escalating |
+| [Onboarding and Offboarding Checklist]| Accounts, device setup, access, equipment return	Shows you can run a |
+| [Ticket Writing and Customer Communication]| Good ticket notes, priorities, difficult calls, message examples |
+
 
 
 ## About
