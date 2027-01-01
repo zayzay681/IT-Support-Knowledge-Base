@@ -8,12 +8,12 @@ Practical troubleshooting documentation for Level 1 and Level 2 IT support.
 | --- | --- |
 | [IT Support Playbook]| Priorities, escalation and step-by-step fixes for common Level 1 and Level 2 problems |
 | [Log Analysis Guide]| Reading Windows, Linux and macOS logs to find the cause of a fault |
-| [Remote Access Guide]| Access Tools, Instruction and Guide for Windows, macOS and Linux |
-| [IT Support Command Reference]| Covering CMD, PowerShell, macOS and Linux commands |
-| [Acitve Directory and Microsoft 365 Administration]| Users, groups, password resets, licences, shared mailboxes, MFA |
+| [Remote Access Guide]| Remote access tools and step-by-step guidance for Windows, macOS and Linux |
+| [IT Support Command Reference]| CMD, PowerShell, macOS and Linux command reference |
+| [Active Directory and Microsoft 365 Administration]| Users, groups, password resets, licences, shared mailboxes, MFA |
 | [Networking Fundamentals for Support]| IP addressing, DNS, DHCP, subnets, VLANs, VPN, common ports |
 | [Security Incident Response for Help Desk]| Spotting phishing, isolating devices, collecting evidence, escalating |
-| [Onboarding and Offboarding Checklist]| Accounts, device setup, access, equipment return	Shows you can run a |
+| [Onboarding and Offboarding Checklist]| Accounts, device setup, access and equipment return |
 | [Ticket Writing and Customer Communication]| Good ticket notes, priorities, difficult calls, message examples |
 
 
