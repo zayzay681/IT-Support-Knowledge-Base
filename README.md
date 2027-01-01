@@ -8,6 +8,7 @@ Practical troubleshooting documentation for Level 1 and Level 2 IT support.
 | --- | --- |
 | [IT Support Playbook](it-support-playbook.md) | Priorities, escalation and step-by-step fixes for common Level 1 and Level 2 problems |
 | [Log Analysis Guide](log-analysis-guide.md) | Reading Windows, Linux and macOS logs to find the cause of a fault |
+| [Log Analysis Guide](log-analysis-guide.md) | Reading Windows, Linux and macOS logs to find the cause of a fault |
 
 ## About
 
